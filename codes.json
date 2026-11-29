@@ -3585,7 +3585,15 @@
       "pending": false,
       "collect_url": null,
       "found_at": "2026-11-29T12:46:15.918571+00:00"
+    },
+    {
+      "code": "saxz2",
+      "date": "2026-11-29",
+      "source": "coinscrazy.com",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-11-29T21:01:35.568818+00:00"
     }
   ],
-  "updated_at": "2026-11-29T12:46:15.918628+00:00"
+  "updated_at": "2026-11-29T21:01:35.568884+00:00"
 }
