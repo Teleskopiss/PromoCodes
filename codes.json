@@ -1860,7 +1860,17 @@
       "source": "taplink.cc/gaminator",
       "pending": false,
       "collect_url": null,
-      "found_at": "2026-11-26T15:41:14.817244+00:00"
+      "found_at": "2026-11-26T15:41:14.817244+00:00",
+      "replaced": true,
+      "replaced_at": "2026-11-30T12:36:27.971392+00:00"
+    },
+    {
+      "code": "8cns2",
+      "date": "2026-11-30",
+      "source": "taplink.cc/gaminator",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-11-30T12:36:27.971392+00:00"
     }
   ],
   "slotpark": [
@@ -3560,7 +3570,9 @@
       "source": "taplink.cc/slotpark",
       "pending": false,
       "collect_url": null,
-      "found_at": "2026-11-26T15:41:14.817331+00:00"
+      "found_at": "2026-11-26T15:41:14.817331+00:00",
+      "replaced": true,
+      "replaced_at": "2026-11-30T12:36:27.971534+00:00"
     },
     {
       "code": "8dh2",
@@ -3593,7 +3605,23 @@
       "pending": false,
       "collect_url": null,
       "found_at": "2026-11-29T21:01:35.568818+00:00"
+    },
+    {
+      "code": "7sna2",
+      "date": "2026-11-30",
+      "source": "coinscrazy.com",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-11-30T12:36:27.971534+00:00"
+    },
+    {
+      "code": "cxmw2",
+      "date": "2026-11-30",
+      "source": "taplink.cc/slotpark",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-11-30T12:36:27.971534+00:00"
     }
   ],
-  "updated_at": "2026-11-30T02:43:32.583222+00:00"
+  "updated_at": "2026-11-30T12:36:27.971622+00:00"
 }
