@@ -3629,7 +3629,15 @@
       "pending": false,
       "collect_url": null,
       "found_at": "2026-12-01T21:08:18.968436+00:00"
+    },
+    {
+      "code": "8mkg",
+      "date": "2026-12-02",
+      "source": "coinscrazy.com",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-12-02T16:48:13.699831+00:00"
     }
   ],
-  "updated_at": "2026-12-01T21:08:18.968498+00:00"
+  "updated_at": "2026-12-02T16:48:13.699911+00:00"
 }
