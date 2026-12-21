@@ -1920,7 +1920,17 @@
       "source": "taplink.cc/gaminator",
       "pending": false,
       "collect_url": null,
-      "found_at": "2026-12-17T15:28:45.428390+00:00"
+      "found_at": "2026-12-17T15:28:45.428390+00:00",
+      "replaced": true,
+      "replaced_at": "2026-12-21T17:55:43.145905+00:00"
+    },
+    {
+      "code": "f882aa",
+      "date": "2026-12-21",
+      "source": "taplink.cc/gaminator",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-12-21T17:55:43.145905+00:00"
     }
   ],
   "slotpark": [
@@ -3872,7 +3882,9 @@
       "source": "taplink.cc/slotpark",
       "pending": false,
       "collect_url": null,
-      "found_at": "2026-12-17T15:28:45.428483+00:00"
+      "found_at": "2026-12-17T15:28:45.428483+00:00",
+      "replaced": true,
+      "replaced_at": "2026-12-21T17:55:43.146011+00:00"
     },
     {
       "code": "scc222",
@@ -3897,7 +3909,15 @@
       "pending": false,
       "collect_url": null,
       "found_at": "2026-12-19T21:47:00.498136+00:00"
+    },
+    {
+      "code": "jdj2",
+      "date": "2026-12-21",
+      "source": "taplink.cc/slotpark",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-12-21T17:55:43.146011+00:00"
     }
   ],
-  "updated_at": "2026-12-21T08:02:45.802901+00:00"
+  "updated_at": "2026-12-21T17:55:43.146105+00:00"
 }
