@@ -3995,7 +3995,15 @@
       "pending": false,
       "collect_url": null,
       "found_at": "2026-12-28T10:35:22.134862+00:00"
+    },
+    {
+      "code": "8fnsa",
+      "date": "2026-12-29",
+      "source": "coinscrazy.com",
+      "pending": false,
+      "collect_url": null,
+      "found_at": "2026-12-29T11:49:29.280882+00:00"
     }
   ],
-  "updated_at": "2026-12-29T03:42:37.155813+00:00"
+  "updated_at": "2026-12-29T11:49:29.280955+00:00"
 }
